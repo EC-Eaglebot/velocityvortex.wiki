@@ -1,1 +1,2 @@
-[Legal/Illegal Parts List](http://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/2015-2016-legal-illegal-parts-list.pdf)
+* [Spare Parts Store](http://www.tetrixrobotics.com/extra_TETRIX_parts_for_FTC)
+* [Legal/Illegal Parts List](http://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/2015-2016-legal-illegal-parts-list.pdf)
