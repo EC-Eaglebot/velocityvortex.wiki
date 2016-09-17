@@ -1,0 +1,1 @@
+[Legal/Illegal Parts List](http://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/2015-2016-legal-illegal-parts-list.pdf)
