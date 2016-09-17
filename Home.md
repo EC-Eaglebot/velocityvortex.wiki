@@ -1,4 +1,7 @@
 Welcome to the Eastern Christian Eaglebot Wiki.
 
 
-Link to [Pushbot Build Guide](http://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/2016-2017-season/pushbot-build-guide.pdf)
+Go here for build resources
+Go here for videos
+
+If you have something that would be helpful to post on the wiki, you can send it to timsteen@easternchristian.org
