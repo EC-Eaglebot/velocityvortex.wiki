@@ -1,4 +1,5 @@
 Game Manuals
+* [1 Page Game Description](https://firstinspiresst01.blob.core.windows.net/ftc/velocity-vortex-one-page.pdf)
 * [Part 1 (General Rules)](https://firstinspiresst01.blob.core.windows.net/ftc/game-manual-part-1.pdf)
 * [Part 2 (Game Specific Rules)](https://firstinspiresst01.blob.core.windows.net/ftc/game-manual-part-2.pdf)
 
