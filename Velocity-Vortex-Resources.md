@@ -1,3 +1,5 @@
-[Playing Field Build Guide](https://firstinspiresst01.blob.core.windows.net/ftc/velocity-vortex-diy-guide.pdf)
+Building the Play Field
 
-[Should we buy these mats for the playing field?](https://www.amazon.com/We-Sell-Mats-Interlocking-Anti-Fatigue/dp/B001EJPGG4?th=1) $25 x 6 sets = $150
+* [Playing Field Build Guide](https://firstinspiresst01.blob.core.windows.net/ftc/velocity-vortex-diy-guide.pdf)
+*[Should we buy these mats for the playing field?](https://www.amazon.com/We-Sell-Mats-Interlocking-Anti-Fatigue/dp/B001EJPGG4?th=1) $25 x 6 sets = $150
+* [Perimeter Build Guide](http://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/2016-2017-season/low-cost-field-perimeter-build-guide.pdf)
