@@ -10,4 +10,5 @@ Building the Play Field
 * [Perimeter Build Guide](http://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/2016-2017-season/low-cost-field-perimeter-build-guide.pdf)
 
 Other Resources
+* [FTC Forum](http://ftcforum.usfirst.org/forum.php)
 * [Scoring Calculator](http://milkenknights.com/ftc1617)
