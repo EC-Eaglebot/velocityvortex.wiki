@@ -7,17 +7,53 @@ Draft of our progress developing the FIRST Tech Challenge robot
 Goals of the Meeting:
 * Meet each other
 * View the new FTC challenge
+* begin brainstorming
+
+What Happened:
+* 8 students attended (Tyler, Matt, Marco, AJ, David, Gabe, Cassidy, Justin)
+* 4 coaches were there (Steen, Silbernagel, Mr. & Mrs. Rudd)
+* built "money airplanes" as engineering warm-up
+* watched video twice
+* discussed game and possible solutions
+* opened and organized Tetrix Kit
+(post results of brainstorming)
 
 **Meeting: Monday, September 12, 2016; 3 - 5pm**
 
-(details of meeting here)
+Goals of the Meeting:
+* Look up rules and discuss scenarios ("is this against the rules")
+* continued brainstorming, making specifications
+
+What Happened:
+* students: Gabe, David, Yeri, Selena, Sam?, ?sorry I forget who else?
+* coaches: Mr. Steen
+* many new team members, so we watched the video and discussed Velocity Vortex
+* individuals sketched or listed a "game plan" that they would like to follow for scoring points
 
 **Meeting: Wednesday, September 14, 2016; 3 - 5pm**
 
-(details of meeting here)
+Goals of the Meeting:
+* Look up rules and discuss scenarios ("is this against the rules")
+* continued brainstorming, making specifications
+
+What Happened:
+* students: AJ, David, ???
+* coaches: Mrs. Rudd, Mr. Silbernagel, Mr. Steen part-time
+* (that thing on the board)
+* found some sample build guides
+* started to get "hands on" by trying to connect pieces together...both the control systems and framing
 
 **Meeting: Saturday, September 17, 2016; 9 - 11am**
 
-(details of meeting here)
+Goals of the Meeting:
+* organize the team into subgroups
+* begin initial steps in developing PushBot example
+
+What Happened:
+* students: Jack, Selena, AJ, Gabe, Cassidy, Sam, David, Yeri
+* coaches: Mr. Rudd, Mr. Silbernagel, Mr. Steen 
+* Build team consists of Jack, Selena, David, and AJ (with Mr. Silbernagel), team managed to build frame of pushbot with attached wheels
+* Programming team of Yeri, Cassidy, and Gabe installed NetBeans, starting tutorials on Java
+* Mr. Steen and Sam built GitHub site, found resources and videos 
 
 **Meeting: Monday, September 19, 2016; 3 - 5pm**
