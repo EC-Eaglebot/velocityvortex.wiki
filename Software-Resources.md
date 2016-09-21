@@ -1,6 +1,7 @@
 # Links
 
 - [An overview video of the entire communication system (VERY HELPFUL)](https://www.youtube.com/watch?v=5omOF2WvI8M)
+- [Android Studio FTC Forum](http://ftcforum.usfirst.org/archive/index.php/f-159.html)
 
 # Guides
 
@@ -8,6 +9,8 @@ For programming PushBot (or any other robot) it looks like we'll be looking at t
 
 - [PushBod Build Guide](http://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/2016-2017-season/pushbot-build-guide.pdf) (especially the sections called _Preparing the Robot Controller and Driver Station cell phones_ and _Deploying the Robot Controller and Driver Station Applications_.
 - [FTC SDK User Manual](https://github.com/ftctechnh/ftc_app/releases)
+- [FTC Training Manual](http://www.ortop.org/ftc/Documents/FTCTraining%20Manual%20v0_94.pdf) Step by step instructions for getting the environment ready and working.
+
 
 # Tools
 
