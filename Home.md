@@ -15,7 +15,6 @@ A Brief List of Things To Do:
 
 This link give us an idea of how to collect the object from the floor. Watch it from 1:00. 
 
-
 For our robot, the plastic things will go opposite direction.
 
 
