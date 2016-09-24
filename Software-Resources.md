@@ -30,3 +30,7 @@ From what I see so far it looks like well be using at least the following tools.
     - I've created a [fork of the FTC SDK in our group](https://github.com/EC-Eaglebot/ftc_app) for us to collaborate on.
 
 The list is in approximately the order you'll want to learn the tools in, but it is not a strict order. Don't worry about learning everything about a topic either. If you're feeling stuck in a topic move on and try another one. You can always go back if you need to learn more later.
+
+#Troubleshooting
+
+- A forum post about phones not direct connecting:[FTC Forum](http://ftcforum.usfirst.org/showthread.php?4528-App-hangs-at-the-quot-Connecting-quot-phase-of-direct-wifi-between-driver-station-and-robot/page3)
