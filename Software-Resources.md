@@ -34,3 +34,4 @@ The list is in approximately the order you'll want to learn the tools in, but it
 #Troubleshooting
 
 - A forum post about phones not direct connecting:[FTC Forum](http://ftcforum.usfirst.org/showthread.php?4528-App-hangs-at-the-quot-Connecting-quot-phase-of-direct-wifi-between-driver-station-and-robot/page3)
+- A [troubleshooting guide](http://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/control-system-troubleshooting-guide.pdf) from FTC
