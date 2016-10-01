@@ -18,6 +18,7 @@ From what I see so far it looks like well be using at least the following tools.
 
 -   The [Java programming language](https://en.wikipedia.org/wiki/Java_(programming_language)) to tell our robot what to do.
     -   [The Java™ Tutorials](http://docs.oracle.com/javase/tutorial/)
+    -   [Udacity Java Tutorials](https://classroom.udacity.com/courses/cs046/lessons/176475143/concepts/2134892980923)
 -   [Git](https://git-scm.com) and [GitHub](https://github.com) for collaboratively developing our code.
     -   [GitHub Desktop](https://desktop.github.com) for working with our Git projects on your computer.
     -   [Try Git](https://try.github.io/) - a short Git introduction.
@@ -26,6 +27,7 @@ From what I see so far it looks like well be using at least the following tools.
     -   [Hello World](https://guides.github.com/activities/hello-world/) - GitHub's introduction to GitHub.
 -   Android Studio for developing the apps (with Java) to control our robot.
     -   [Android Studio Tutorials](https://developer.android.com/training/index.html)
+    -   [Udacity Android Studio Tutorial](https://classroom.udacity.com/courses/ud853/lessons/1395568821/concepts/16012593060923)
 -   The FTC SDK
     - I've created a [fork of the FTC SDK in our group](https://github.com/EC-Eaglebot/ftc_app) for us to collaborate on.
 
