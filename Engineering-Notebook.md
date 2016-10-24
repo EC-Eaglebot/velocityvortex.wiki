@@ -59,10 +59,12 @@ What Happened:
 * Mr. Steen and Sam built GitHub site, found resources and videos 
 ![9/17/16](http://i.imgur.com/oPnv1hn.jpg)
 ![9/17/16](http://i.imgur.com/qlBmacZ.jpg)
+
 **Meeting: Monday, September 19, 2016; 3 - 5pm**
 
 **Meeting: Wednesday, September 21, 2016; 3 - 5pm**
 ![9/21/16](http://i.imgur.com/D5VLIFn.jpg)
+
 **Meeting: Saturday, September 24, 2016; 9 - 11am**
 
 **Meeting: Monday, September 26, 2016; 3 - 5pm**
@@ -79,8 +81,10 @@ What Happened:
 
 **Meeting: Saturday, October 8, 2016; 9 - 11am**
 -No meeting; Columbus Day Weekend
+
 **Meeting: Monday, October 10, 2016; 3 - 5pm**
 -No meeting; Columbus Day
+
 **Meeting: Wednesday, October 12, 2016; 3 - 5pm**
 ![10/12/16](http://i.imgur.com/zZWP1Fn.jpg)
 
@@ -92,6 +96,7 @@ What Happened:
 
 **Meeting: Saturday, October 22, 2016; 9 - 11am**
 -No Meeting
+
 **Meeting: Monday, October 24, 2016; 3 - 5pm**
 
 **Meeting: Wednesday, October 26, 2016; 3 - 5pm**
