@@ -57,20 +57,19 @@ What Happened:
 * Build team consists of Jack, Selena, David, and AJ (with Mr. Silbernagel), team managed to build frame of pushbot with attached wheels
 * Programming team of Yeri, Cassidy, and Gabe installed NetBeans, starting tutorials on Java
 * Mr. Steen and Sam built GitHub site, found resources and videos 
-![9/17/16](http://imgur.com/oPnv1hn)
-![9/17/16](http://imgur.com/qlBmacZ)
+![9/17/16](http://i.imgur.com/oPnv1hn.jpg)
+![9/17/16](http://i.imgur.com/qlBmacZ.jpg)
 **Meeting: Monday, September 19, 2016; 3 - 5pm**
 
 **Meeting: Wednesday, September 21, 2016; 3 - 5pm**
-![9/21/16](http://imgur.com/D5VLIFn)
-![9/21/16](http://imgur.com/D5VLIFn)
+![9/21/16](http://i.imgur.com/D5VLIFn.jpg)
 **Meeting: Saturday, September 24, 2016; 9 - 11am**
 
 **Meeting: Monday, September 26, 2016; 3 - 5pm**
-![h9/21/16](http://imgur.com/f6M4yVg)
+![h9/21/16](http://i.imgur.com/f6M4yVg.jpg)
 
 **Meeting: Wednesday, September 28, 2016; 3 - 5pm**
-![9/28/16](http://imgur.com/h1IUut8)
+![9/28/16](http://i.imgur.com/h1IUut8.jpg)
 
 **Meeting: Saturday, October 1, 2016; 9 - 11am**
 
@@ -83,7 +82,7 @@ What Happened:
 **Meeting: Monday, October 10, 2016; 3 - 5pm**
 
 **Meeting: Wednesday, October 12, 2016; 3 - 5pm**
-![10/12/16](http://imgur.com/zZWP1Fn)
+![10/12/16](http://i.imgur.com/zZWP1Fn.jpg)
 
 **Meeting: Saturday, October 15, 2016; 9 - 11am**
 
