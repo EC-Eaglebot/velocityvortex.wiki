@@ -43,6 +43,8 @@ What Happened:
 * found some sample build guides
 * started to get "hands on" by trying to connect pieces together...both the control systems and framing
 
+
+
 **Meeting: Saturday, September 17, 2016; 9 - 11am**
 
 Goals of the Meeting:
@@ -55,5 +57,58 @@ What Happened:
 * Build team consists of Jack, Selena, David, and AJ (with Mr. Silbernagel), team managed to build frame of pushbot with attached wheels
 * Programming team of Yeri, Cassidy, and Gabe installed NetBeans, starting tutorials on Java
 * Mr. Steen and Sam built GitHub site, found resources and videos 
-
+![9/17/16](http://imgur.com/oPnv1hn)
+![9/17/16](http://imgur.com/qlBmacZ)
 **Meeting: Monday, September 19, 2016; 3 - 5pm**
+
+**Meeting: Wednesday, September 21, 2016; 3 - 5pm**
+![9/21/16](http://imgur.com/D5VLIFn)
+![9/21/16](http://imgur.com/D5VLIFn)
+**Meeting: Saturday, September 24, 2016; 9 - 11am**
+
+**Meeting: Monday, September 26, 2016; 3 - 5pm**
+![h9/21/16](http://imgur.com/f6M4yVg)
+
+**Meeting: Wednesday, September 28, 2016; 3 - 5pm**
+![9/28/16](http://imgur.com/h1IUut8)
+
+**Meeting: Saturday, October 1, 2016; 9 - 11am**
+
+**Meeting: Monday, October 3, 2016; 3 - 5pm**
+
+**Meeting: Wednesday, October 5, 2016; 3 - 5pm**
+
+**Meeting: Saturday, October 8, 2016; 9 - 11am**
+
+**Meeting: Monday, October 10, 2016; 3 - 5pm**
+
+**Meeting: Wednesday, October 12, 2016; 3 - 5pm**
+![10/12/16](http://imgur.com/zZWP1Fn)
+
+**Meeting: Saturday, October 15, 2016; 9 - 11am**
+
+**Meeting: Monday, October 17, 2016; 3 - 5pm**
+
+**Meeting: Wednesday, October 19, 2016; 3 - 5pm**
+
+**Meeting: Saturday, October 22, 2016; 9 - 11am**
+
+**Meeting: Monday, October 24, 2016; 3 - 5pm**
+
+**Meeting: Wednesday, October 26, 2016; 3 - 5pm**
+
+**Meeting: Saturday, October 29, 2016; 9 - 11am**
+
+**Meeting: Monday, October 31, 2016; 3 - 5pm**
+
+**Meeting: Wednesday, November 2, 2016; 3 - 5pm**
+
+**Meeting: Saturday, November 5, 2016; 9 - 11am**
+
+**Meeting: Monday, November 7, 2016; 3 - 5pm**
+
+**Meeting: Wednesday, November 9, 2016; 3 - 5pm**
+
+**Meeting: Saturday, November 12, 2016; 9 - 11am**
+
+**Meeting: Monday, November 14, 2016; 3 - 5pm**
