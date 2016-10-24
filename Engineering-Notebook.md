@@ -78,9 +78,9 @@ What Happened:
 **Meeting: Wednesday, October 5, 2016; 3 - 5pm**
 
 **Meeting: Saturday, October 8, 2016; 9 - 11am**
-
+-No meeting; Columbus Day Weekend
 **Meeting: Monday, October 10, 2016; 3 - 5pm**
-
+-No meeting; Columbus Day
 **Meeting: Wednesday, October 12, 2016; 3 - 5pm**
 ![10/12/16](http://i.imgur.com/zZWP1Fn.jpg)
 
@@ -91,7 +91,7 @@ What Happened:
 **Meeting: Wednesday, October 19, 2016; 3 - 5pm**
 
 **Meeting: Saturday, October 22, 2016; 9 - 11am**
-
+-No Meeting
 **Meeting: Monday, October 24, 2016; 3 - 5pm**
 
 **Meeting: Wednesday, October 26, 2016; 3 - 5pm**
