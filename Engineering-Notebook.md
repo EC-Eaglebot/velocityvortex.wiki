@@ -120,7 +120,6 @@ What Happened:
 **Meeting: Monday, November 14, 2016; 3 - 5pm**
 
 **Meeting: Wednesday, November 16, 2016; 3 - 5pm**
-Meeting: Wednesday, November 16, 2016; 3 - 5pm
 
 Coaches Present: Tim Steen, Tim Rudd, Mike Silbernagel, Kristen Rudd
 
