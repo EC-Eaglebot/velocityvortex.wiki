@@ -132,7 +132,7 @@ Coaches Present: Tim Steen, Tim Rudd, Mike Silbernagel, Kristen Rudd
 
 Members Present: Cassidy Langenfeld, Sam Chen, Gabe Roberto, David Visser
 
-Software team worked on autonomous programs primarily with light sensors and secondarily to push cap ball off platform
+-Software team worked on autonomous programs primarily with light sensors and secondarily to push cap ball off platform
 Priority Level:
 
 **1.** 2 beacons, shooter, center
@@ -143,7 +143,7 @@ Priority Level:
 
 **4.** Just beacons
 
-Hardware team worked on constructing a working arm for pushing balls up ramps/off platform
+-Hardware team worked on constructing a working arm for pushing balls up ramps/off platform
 
 **1.** Need to attach sensors
 
