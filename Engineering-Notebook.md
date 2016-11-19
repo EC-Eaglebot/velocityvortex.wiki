@@ -120,6 +120,11 @@ What Happened:
 **Meeting: Monday, November 14, 2016; 3 - 5pm**
 
 **Meeting: Wednesday, November 16, 2016; 3 - 5pm**
+Meeting: Wednesday, November 16, 2016; 3 - 5pm
+
+Coaches Present: Tim Steen, Tim Rudd, Mike Silbernagel, Kristen Rudd
+
+Members Present: Gaby Burgos, Yerry Wright, Rachel Liu, Mike Yu, Simon Zhang, Gabe Roberto, AJ Lopez, Claire Zhuo 
 
 **Meeting: Saturday, November 19, 2016: 9 - 11am**
 Saturday Morning, 9:00am - 11:00am
