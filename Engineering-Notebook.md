@@ -118,3 +118,25 @@ What Happened:
 **Meeting: Saturday, November 12, 2016; 9 - 11am**
 
 **Meeting: Monday, November 14, 2016; 3 - 5pm**
+
+**Meeting: Wednesday, November 16, 2016; 3 - 5pm**
+
+**Meeting: Saturday, November 19, 2016: 9 - 11am**
+Saturday Morning, 9:00am - 11:00am
+
+Coaches Present: Tim Steen, Tim Rudd, Mike Silbernagel, Kristen Rudd
+
+Members Present: Cassidy Langenfeld, Sam Chen, Gabe Roberto, David Visser
+
+Software team worked on autonomous programs primarily with light sensors and secondarily to push cap ball off platform
+Priority Level:
+**1.** 2 beacons, shooter, center
+**2.** Shooter, center
+**3.** Center
+**4.** Just beacons
+Hardware team worked on constructing a working arm for pushing balls up ramps/off platform
+**1.** Need to attach sensors
+**2.** Need plates for atttaching modules
+**3.** Servo arm
+- Administration submitted student forms and budget items
+- Makeshift beacon platform built for game play (13 cups high)
