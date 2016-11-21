@@ -153,3 +153,15 @@ Priority Level:
 
 - Administration submitted student forms and budget items
 - Makeshift beacon platform built for game play (13 cups high)
+
+
+**Meeting 029: Monday, November 21, 2016, 3:00-5:00pm**
+
+Coaches: Tim Steen, Mike Silbernagel, Kristen Rudd
+
+Students: Cassidy Langenfeld, Joe Jiang, Rachel Liu, Sam Chen, Claire Zhuo, AJ Lopez
+
+- Hardware team worked on building a “pusher arm”
+- Tried to decide if we should buy a new fuse since ours may have been blown out
+- Software team looked over code that incorporated and output light sensor values
+- Test drove to see what the new model and software could do, without the pusher arm attached yet.
