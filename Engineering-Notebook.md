@@ -167,7 +167,7 @@ Students: Cassidy Langenfeld, Joe Jiang, Rachel Liu, Sam Chen, Claire Zhuo, AJ L
 - Test drove to see what the new model and software could do, without the pusher arm attached yet.
 
 
-**Meeting 030: Friday, January 19th, 2016, 12:15-2:15pm**
+**Meeting 030: Friday, January 19th, 2017, 12:15-2:15pm**
 
 Coaches: Kristen Rudd and Mr. Steen
 
