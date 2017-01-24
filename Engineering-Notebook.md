@@ -165,3 +165,14 @@ Students: Cassidy Langenfeld, Joe Jiang, Rachel Liu, Sam Chen, Claire Zhuo, AJ L
 - Tried to decide if we should buy a new fuse since ours may have been blown out
 - Software team looked over code that incorporated and output light sensor values
 - Test drove to see what the new model and software could do, without the pusher arm attached yet.
+
+
+**Meeting 030: Friday, January 19th, 2016, 12:15-2:15pm**
+
+Coaches: Kristen Rudd and Mr. Steen
+
+Students: Gabe, Rachel Liu, Claire, David, AJ Lopez, Mike U 
+
+-Practiced driving
+-Applied Loctite to wheels of robot
+-Built bar in the middle of robot in order to stop particles from passing through
