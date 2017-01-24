@@ -173,6 +173,6 @@ Coaches: Kristen Rudd and Mr. Steen
 
 Students: Gabe, Rachel Liu, Claire, David, AJ Lopez, Mike U 
 
--Practiced driving
--Applied Loctite to wheels of robot
--Built bar in the middle of robot in order to stop particles from passing through
+* Practiced driving
+* Applied Loctite to wheels of robot
+* Built bar in the middle of robot in order to stop particles from passing through
